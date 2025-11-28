@@ -32,7 +32,6 @@ The Memory Vault is a modern, responsive landing page designed to present a serv
 
 ```
 The Memory Vault/
-│
 ├── index.html          # Main HTML file with all page sections
 ├── styles.css          # Custom CSS styles and animations
 ├── script.js           # JavaScript for interactivity
